@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="280" role="img" aria-label="Awesome Log Management and Analytics Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#111a3a"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="streamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="70" x2="1200" y2="70"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="200" y1="0" x2="200" y2="280"/>
+    <line x1="400" y1="0" x2="400" y2="280"/>
+    <line x1="600" y1="0" x2="600" y2="280"/>
+    <line x1="800" y1="0" x2="800" y2="280"/>
+    <line x1="1000" y1="0" x2="1000" y2="280"/>
+  </g>
+
+  <!-- Dynamic Animated Background Elements (Log Streams & Telemetry Bars) -->
+  <g opacity="0.35">
+    <!-- Animated log stream lines -->
+    <rect x="-240" y="42" width="240" height="3" rx="1.5" fill="url(#streamGrad)">
+      <animate attributeName="x" from="-240" to="1200" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-320" y="95" width="320" height="2.5" rx="1.25" fill="url(#streamGrad)">
+      <animate attributeName="x" from="-320" to="1200" dur="7s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-200" y="185" width="200" height="2.5" rx="1.25" fill="url(#streamGrad)">
+      <animate attributeName="x" from="-200" to="1200" dur="4.8s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-280" y="238" width="280" height="3" rx="1.5" fill="url(#streamGrad)">
+      <animate attributeName="x" from="-280" to="1200" dur="6.2s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Animated telemetry bars on right side -->
+    <g fill="#38bdf8" opacity="0.45">
+      <rect x="980" y="190" width="12" height="50" rx="3">
+        <animate attributeName="height" values="30;75;40;65;30" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="210;165;200;175;210" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1002" y="170" width="12" height="70" rx="3" fill="#818cf8">
+        <animate attributeName="height" values="65;35;80;45;65" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="175;205;160;195;175" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1024" y="180" width="12" height="60" rx="3" fill="#34d399">
+        <animate attributeName="height" values="45;85;30;70;45" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="195;155;210;170;195" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1046" y="160" width="12" height="80" rx="3">
+        <animate attributeName="height" values="75;40;90;50;75" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="165;200;150;190;165" dur="3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Pulsing status nodes -->
+    <circle cx="110" cy="60" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="70" r="4" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (rendered last so never hidden) -->
+  <g>
+    <rect x="140" y="64" width="920" height="152" rx="12" fill="#0b1021" fill-opacity="0.72" stroke="url(#accentGrad)" stroke-width="1.5"/>
+    <text x="600" y="128" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+      Awesome Log Management &amp; Analytics
+    </text>
+    <text x="600" y="172" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1" letter-spacing="0.4">
+      High-Throughput Log Ingestion • S3/Object-Storage Engines • OpenTelemetry Pipelines • Real-Time Tail &amp; SIEM
+    </text>
+    <rect x="440" y="192" width="320" height="3" rx="1.5" fill="url(#accentGrad)"/>
+  </g>
+</svg>
