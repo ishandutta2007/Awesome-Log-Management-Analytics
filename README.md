@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Log-Management-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Log-Management-Analytics?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Log-Management-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Log-Management-Analytics?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -54,79 +54,79 @@ The global log management and analytics market is estimated at **$4.1B–$4.56B 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Elasticsearch (`elastic/elasticsearch`)](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+- **[Elasticsearch (`elastic/elasticsearch`)](https://github.com/elastic/elasticsearch)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   Distributed, RESTful search and analytics engine at the heart of the Elastic Stack, powering high-speed full-text log indexing, aggregations, and SIEM workflows.
 
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   High-throughput column-oriented OLAP database widely deployed as the storage backend for ultra-fast, petabyte-scale structured log analytics and SQL querying.
 
-- **[SigNoz (`SigNoz/signoz`)](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz (`SigNoz/signoz`)](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   OpenTelemetry-native full-stack observability suite backed by ClickHouse providing fast SQL-based log filtering, live tailing, and one-click correlation with distributed traces.
 
-- **[Grafana Loki (`grafana/loki`)](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki (`grafana/loki`)](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   Apache-2.0 horizontally scalable, multi-tenant log aggregation system inspired by Prometheus that indexes only metadata labels and stores compressed log chunks in S3, GCS, or Azure Blob.
 
-- **[OpenObserve (`openobserve/openobserve`)](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve (`openobserve/openobserve`)](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   High-performance Rust observability platform for logs, metrics, and traces storing compressed Parquet files on S3/MinIO with SQL/PromQL search and ~140x lower storage costs than Elasticsearch.
 
-- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-performance, memory-safe Rust observability data pipeline for collecting, parsing (VRL), redacting PII, and routing logs across 50+ sources and destinations.
 
-- **[Dozzle (`amir20/dozzle`)](https://github.com/amir20/dozzle)** [![GitHub stars](https://img.shields.io/github/stars/amir20/dozzle?style=social&color=white)](https://github.com/amir20/dozzle/stargazers)  
+- **[Dozzle (`amir20/dozzle`)](https://github.com/amir20/dozzle)** [![GitHub_Stars](https://img.shields.io/github/stars/amir20/dozzle?style=social&color=white)](https://github.com/amir20/dozzle/stargazers)  
   Lightweight, zero-storage real-time web log viewer for Docker and Kubernetes containers featuring instant regex search, multi-host streaming, and split-screen tailing.
 
-- **[Logstash (`elastic/logstash`)](https://github.com/elastic/logstash)** [![GitHub stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
+- **[Logstash (`elastic/logstash`)](https://github.com/elastic/logstash)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
   Server-side data processing pipeline ingesting logs from multiple sources simultaneously, transforming records with Grok filters, and shipping to downstream stores.
 
-- **[OpenSearch (`opensearch-project/OpenSearch`)](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch (`opensearch-project/OpenSearch`)](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   Apache-2.0 community-driven distributed search and analytics engine paired with OpenSearch Dashboards for full-text log indexing, PPL querying, and SIEM security analytics.
 
-- **[Fluentd (`fluent/fluentd`)](https://github.com/fluent/fluentd)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
+- **[Fluentd (`fluent/fluentd`)](https://github.com/fluent/fluentd)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
   CNCF graduated unified logging layer decoupling data sources from backend systems with 1,000+ community plugins for log parsing, buffering, and routing.
 
-- **[Quickwit (`quickwit-oss/quickwit`)](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+- **[Quickwit (`quickwit-oss/quickwit`)](https://github.com/quickwit-oss/quickwit)** [![GitHub_Stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
   Cloud-native, Rust-based distributed search engine built directly on object storage (S3, GCS, Azure) delivering sub-second full-text log and trace searches with decoupled compute and storage.
 
-- **[lnav - Logfile Navigator (`tstack/lnav`)](https://github.com/tstack/lnav)** [![GitHub stars](https://img.shields.io/github/stars/tstack/lnav?style=social&color=white)](https://github.com/tstack/lnav/stargazers)  
+- **[lnav - Logfile Navigator (`tstack/lnav`)](https://github.com/tstack/lnav)** [![GitHub_Stars](https://img.shields.io/github/stars/tstack/lnav?style=social&color=white)](https://github.com/tstack/lnav/stargazers)  
   Advanced terminal-based log file viewer automatically detecting timestamps and formats, merging rotated/compressed logs chronologically, and enabling SQL queries over raw logs.
 
-- **[HyperDX (`hyperdxio/hyperdx`)](https://github.com/hyperdxio/hyperdx)** [![GitHub stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
+- **[HyperDX (`hyperdxio/hyperdx`)](https://github.com/hyperdxio/hyperdx)** [![GitHub_Stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
   Open-source developer-friendly observability platform built on ClickHouse and OpenTelemetry unifying logs, traces, metrics, and session replays with intuitive search.
 
-- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   CNCF graduated ultra-lightweight C log and metrics processor/forwarder engineered for Kubernetes DaemonSets, edge nodes, and high-throughput stream processing.
 
-- **[Graylog Open (`Graylog2/graylog2-server`)](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+- **[Graylog Open (`Graylog2/graylog2-server`)](https://github.com/Graylog2/graylog2-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
   Established centralized log management platform combining GELF/Syslog/Beats ingestion pipelines, stream routing, role-based access control, and alerting dashboards.
 
-- **[OpenTelemetry Collector (`open-telemetry/opentelemetry-collector`)](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+- **[OpenTelemetry Collector (`open-telemetry/opentelemetry-collector`)](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
   CNCF vendor-neutral telemetry agent and gateway receiving, transforming, and exporting structured OTLP logs alongside traces and metrics.
 
-- **[Stern (`stern/stern`)](https://github.com/stern/stern)** [![GitHub stars](https://img.shields.io/github/stars/stern/stern?style=social&color=white)](https://github.com/stern/stern/stargazers)  
+- **[Stern (`stern/stern`)](https://github.com/stern/stern)** [![GitHub_Stars](https://img.shields.io/github/stars/stern/stern?style=social&color=white)](https://github.com/stern/stern/stargazers)  
   Multi-pod and multi-container log tailing CLI tool for Kubernetes with color-coded output and regex pod filtering.
 
-- **[Uptrace (`uptrace/uptrace`)](https://github.com/uptrace/uptrace)** [![GitHub stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
+- **[Uptrace (`uptrace/uptrace`)](https://github.com/uptrace/uptrace)** [![GitHub_Stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
   OpenTelemetry APM and log management tool backed by ClickHouse with clean SQL-like query syntax.
 
-- **[Grafana Alloy (`grafana/alloy`)](https://github.com/grafana/alloy)** [![GitHub stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
+- **[Grafana Alloy (`grafana/alloy`)](https://github.com/grafana/alloy)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
   OpenTelemetry Collector distribution with native Prometheus, Loki, and Pyroscope pipelines.
 
-- **[VictoriaLogs (`VictoriaMetrics/VictoriaLogs`)](https://github.com/VictoriaMetrics/VictoriaLogs)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaLogs?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaLogs/stargazers)  
+- **[VictoriaLogs (`VictoriaMetrics/VictoriaLogs`)](https://github.com/VictoriaMetrics/VictoriaLogs)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaLogs?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaLogs/stargazers)  
   Fast, resource-efficient open-source log database from VictoriaMetrics featuring LogsQL querying, automatic field indexing, and minimal RAM/disk footprint.
 
-- **[Parseable (`parseablehq/parseable`)](https://github.com/parseablehq/parseable)** [![GitHub stars](https://img.shields.io/github/stars/parseablehq/parseable?style=social&color=white)](https://github.com/parseablehq/parseable/stargazers)  
+- **[Parseable (`parseablehq/parseable`)](https://github.com/parseablehq/parseable)** [![GitHub_Stars](https://img.shields.io/github/stars/parseablehq/parseable?style=social&color=white)](https://github.com/parseablehq/parseable/stargazers)  
   Lightweight, cloud-native Rust log analytics engine storing ingested JSON/OTLP logs directly in Apache Parquet format on S3-compatible object stores with SQL querying.
 
-- **[Syslog-ng (`syslog-ng/syslog-ng`)](https://github.com/syslog-ng/syslog-ng)** [![GitHub stars](https://img.shields.io/github/stars/syslog-ng/syslog-ng?style=social&color=white)](https://github.com/syslog-ng/syslog-ng/stargazers)  
+- **[Syslog-ng (`syslog-ng/syslog-ng`)](https://github.com/syslog-ng/syslog-ng)** [![GitHub_Stars](https://img.shields.io/github/stars/syslog-ng/syslog-ng?style=social&color=white)](https://github.com/syslog-ng/syslog-ng/stargazers)  
   Battle-tested, high-speed Linux system and network device log collection, parsing, and forwarding daemon.
 
-- **[Rsyslog (`rsyslog/rsyslog`)](https://github.com/rsyslog/rsyslog)** [![GitHub stars](https://img.shields.io/github/stars/rsyslog/rsyslog?style=social&color=white)](https://github.com/rsyslog/rsyslog/stargazers)  
+- **[Rsyslog (`rsyslog/rsyslog`)](https://github.com/rsyslog/rsyslog)** [![GitHub_Stars](https://img.shields.io/github/stars/rsyslog/rsyslog?style=social&color=white)](https://github.com/rsyslog/rsyslog/stargazers)  
   Rocket-fast system for log processing on Linux and Unix systems with modular input/output plugins and RELP support.
 
-- **[OpenSearch Dashboards (`opensearch-project/OpenSearch-Dashboards`)](https://github.com/opensearch-project/OpenSearch-Dashboards)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch-Dashboards?style=social&color=white)](https://github.com/opensearch-project/OpenSearch-Dashboards/stargazers)  
+- **[OpenSearch Dashboards (`opensearch-project/OpenSearch-Dashboards`)](https://github.com/opensearch-project/OpenSearch-Dashboards)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch-Dashboards?style=social&color=white)](https://github.com/opensearch-project/OpenSearch-Dashboards/stargazers)  
   Interactive log exploration, Discover views, and real-time operational visualizations for OpenSearch clusters.
 
-- **[Kubetail (`kubetail-org/kubetail`)](https://github.com/kubetail-org/kubetail)** [![GitHub stars](https://img.shields.io/github/stars/kubetail-org/kubetail?style=social&color=white)](https://github.com/kubetail-org/kubetail/stargazers)  
+- **[Kubetail (`kubetail-org/kubetail`)](https://github.com/kubetail-org/kubetail)** [![GitHub_Stars](https://img.shields.io/github/stars/kubetail-org/kubetail?style=social&color=white)](https://github.com/kubetail-org/kubetail/stargazers)  
   Real-time logging dashboard for Kubernetes clusters enabling multi-pod log tailing in the browser and CLI.
 
 **🧩 Frameworks for building custom systems**: Combine **Fluent Bit / Vector / OpenTelemetry Collector** (for log shipping & PII scrubbing) with **Grafana Loki / OpenObserve / VictoriaLogs** (for S3-backed log storage) and **Grafana** (for unified querying & alerting) for a petabyte-scale, low-cost open-source log analytics stack.
